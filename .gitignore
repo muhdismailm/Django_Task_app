@@ -1,0 +1,45 @@
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database
+db.sqlite3
+db.sqlite3-journal
+*.sqlite3
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Confidential environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials and private keys
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Django generated files
+media/
+staticfiles/
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Testing and cache
+.pytest_cache/
+.coverage
+htmlcov/
