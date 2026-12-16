@@ -8,6 +8,7 @@ class TaskSerializers(serializers.ModelSerializer):
     class Meta:
         model = Task
         fields = '__all__'
+        read_only_fields = ['owner']
 
 class RegisterSerializer(serializers.ModelSerializer):
     password=serializers.CharField(
